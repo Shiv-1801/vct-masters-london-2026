@@ -1,0 +1,21 @@
+# Output CSVs — too large for GitHub
+vct_2026_player_stats.csv
+vct_2026_match_index.csv
+vct_2026_elo_ratings.csv
+vct_2026_elo_history.csv
+vct_2026_match_index.csv
+VCT_2026_MastersLondon_PowerBI.xlsx
+
+# PowerBI file
+*.pbix
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
